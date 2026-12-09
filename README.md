@@ -23,10 +23,10 @@
   <img src="https://skillicons.dev/icons?i=linux,debian,windows,bash,powershell,docker,aws,py,mysql,wordpress,nginx,git&perline=12" alt="Tecnologías">
 </p>
 
-**Sistemas:** Debian, Windows Server 2025 (AD DS, DNS), Proxmox VE, TrueNAS, VirtualBox
-**Redes:** MikroTik RouterOS, OPNsense, nftables, TCP/IP, Wireshark
-**Almacenamiento:** RAID 0/1/5 con mdadm, DRBD
-**Seguridad:** pentesting en laboratorios, hardening, análisis de vulnerabilidades
+- **Sistemas:** Debian, Windows Server 2025 (AD DS, DNS), Proxmox VE, TrueNAS, VirtualBox
+- **Redes:** MikroTik RouterOS, OPNsense, nftables, TCP/IP, Wireshark
+- **Almacenamiento:** RAID 0/1/5 con mdadm, DRBD
+- **Seguridad:** pentesting en laboratorios, hardening, análisis de vulnerabilidades
 
 ### Proyecto destacado
 
