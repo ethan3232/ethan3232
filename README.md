@@ -2,6 +2,7 @@
 <h3 align="center">Estudiante de ASIX · Sistemas y ciberseguridad · Alcoy (Alicante)</h3>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/izan-rubio-espa%C3%B1a/"><img src="https://img.shields.io/badge/LinkedIn-Izan%20Rubio-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://profile.hackthebox.com/profile/01a08a48-f7c7-70c6-b8e5-fb34744a5682"><img src="https://img.shields.io/badge/Hack%20The%20Box-Perfil-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hack The Box"></a>
   <a href="mailto:izarubesp32@gmail.com"><img src="https://img.shields.io/badge/Email-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Disponible-Junior%20%2F%20Pr%C3%A1cticas-2ea44f?style=for-the-badge" alt="Disponible">
